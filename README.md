@@ -153,26 +153,31 @@ git clone https://github.com/demon820308/Acting-And-Art-Skill.git ~/.agents/skil
 
 ## 精选实战示例（Showcase）
 
-### 示例一：三段式电影级强反差 ——「1920年代中国美女面对杀父仇人（10 秒连贯长镜头）」
+### 示例一：强颜欢笑的十秒余韵 ——「咖啡馆听到前任婚讯（10 秒单镜头 + H3 兼容）」
 
-> **场景定位**：背对悲怒隐忍 → 转身“无事发生”温婉伪装 → 收尾 1.5 秒眼底温度骤降的极隐蔽泄密（强度 4/5 · 三段式强反差微表演）｜**分支 B · AI 动态文生视频（含台词）**
+> **场景定位**：掩饰性刺痛 / 礼貌面具下的克制悲伤（强度 3/5 · 压抑 / 微泄密）｜**分支 B · AI 动态文生视频（10 秒，含中文台词，手部不入画）**
 
 #### 一、中文表演拆解
-- **眼神与视线**：转身正面对视时，目光温润平静、眨眼轻缓，表面滴水不漏；当 40 岁军官移开视线准备落座的最后 1.5 秒里，她视线极轻地错开半寸，**眼周柔和感瞬间抽空，瞳孔归于冰冷死寂且不再眨眼**。
-- **脸部微肌群**：对话时眉眼舒展、嘴角挂着得体浅笑；收尾泄密瞬间，**嘴角仍维持着分毫不差的浅笑弧度纹丝未动，但眼周肌肉彻底静止**，瞬间从温和笑意切换为毫无温度的冰冷面具。
-- **呼吸与躯干**：0–3 秒背对时，肩背微不可察地轻颤后被一口深气强行按平；3–8.5 秒全程保持端庄松弛的民国闺秀体态；最后 1.5 秒呼吸骤然放极浅，脊柱在不显山露水间重新绷紧。
-- **肢体与手部**：背对时手指死死攥紧旗袍侧襟至指节发白 → 转身前刻意松开并顺势抚平褶皱，双手优雅交叠于身前 → 收尾 1.5 秒，在军官转身迈步的视觉盲区里，垂落身侧的指尖悄然再度扣紧掌心。
-- **10 秒微时序与台词**：
-  - **0–3s（背对泄密与收敛）**：背对 40 岁国民党军官，双肩极轻一颤，身侧手指攥紧衣襟至指节发白；深吸一口气，松手抚平褶皱。
-  - **3–5.5s（转身戴上完美面具）**：优雅转身面对军官，眉眼彻底舒展，嘴角自然浮现温婉浅笑，双手从容交叠。
-  - **5.5–8.5s（云淡风轻的日常台词）**：迎着军官的目光轻缓颔首，温声说道：**“长官久等了，刚沏好的茶，还热着呢。”**
-  - **8.5–10s（视觉盲区微泄密）**：军官微微移开视线朝茶桌迈步的刹那，她嘴角仍挂着分毫不差的浅笑，眼底的温度却在半秒内彻底归零、变得冰冷静止，身侧指尖悄然再度扣紧。
+- **眼神与视线**：前段焦点先游离失焦、虚落在对方肩侧空气里；中段经由一次沉重缓慢的眨眼重新聚焦、锁住对方单眼，下眼睑边缘蓄起一层极薄的水光但强忍未落，眼周与眼尾肌肉全程静止不参与笑意；尾段台词落定后，视线微微垂落半寸避开直视。
+- **脸部微肌群**：听到消息时眉头内侧极轻地向上挑起一毫米随即压平；戴上面具时仅嘴角向后上方牵起一道克制的礼貌弧度（上半脸不动、下半脸微笑的反差）；台词结束后嘴角弧度多撑住一拍才缓缓松落回平直，下巴颏肌肉轻微上顶收紧并出现一瞬极细微的发颤。
+- **呼吸与躯干**：全程维持脊柱笔直的抗重力体面坐姿。受刺激瞬间胸廓骤停屏息，随后喉部缓慢滚动吞咽一次；说完台词后，一次极缓慢、几乎无声的长吐气，双肩随着吐气微不可察地下沉半寸。
+- **声音与语调**：语速相对本人常态明显偏慢，开句前留出一拍压抑后的极轻吸气；音高整体偏低、起伏极窄而平直，毫无明快上扬感；音量轻柔收住，起音慢而偏软，“挺好的”之后有半秒微卡顿，“祝你们幸福”尾字气声变重、气息微虚下坠。
+- **微时序与泄密**：10 秒完整走完 `听见刺激与屏息消化（0–3秒）→ 眨眼切入、眼先回焦、带笑说出台词（3–6.5秒）→ 笑意强撑后缓落、垂眼长吐气（6.5–10秒）`；核心泄密在吞咽、眼周静止的水光、句中微顿以及笑意缓慢撤退后的下巴微紧。
 
 #### 二、中文提示词
-> 1920年代民国室内电影感中近景，10秒连贯长镜头。画面伊始，一位身着深色素雅民国旗袍、发髻精致的中国年轻女子背对着身后站立的一名40岁国民党军官（身着1920年代笔挺军官制服与武装带，神态沉稳冷峻地看着她）。0至3秒：女子背影静立，双肩微不可察地轻颤一瞬，垂在身侧的手指死死攥紧旗袍衣襟至指节发白；紧接着她无声地深吸一口气，稳住肩背，五指缓缓松开并顺势抚平衣侧褶皱。3至5.5秒：她以轻缓优雅的姿态转身面对军官；转身定格的瞬间，她的眉心彻底舒展，眼周柔和自然，嘴角浮现一抹温婉得体的浅笑，眼神平静清澈，双手自然交叠在身前，仿佛一切从未发生。5.5至8.5秒：她迎着军官的目光从容微微颔首，用温和轻缓、毫无波澜的嗓音开口说道：“长官久等了，刚沏好的茶，还热着呢。”8.5至10秒：就在军官微微移开视线朝茶桌迈步的刹那，镜头仍留在女子脸上——她嘴角那抹礼貌的浅笑弧度纹丝未动，眼底的柔和与温度却在半秒内彻底抽空、变得冰冷静止且不再眨眼，垂在身侧的指尖悄然再度扣紧。
+> 中近景电影感单人镜头，咖啡馆暖调侧逆光，10秒连续镜头。一位面容精致的年轻中国女性端坐于咖啡馆木桌前，乌黑长发微松垂落脸侧，身着浅米色软针织衫。起初（0–3秒），她脊柱笔直端坐，听到话语后胸廓瞬间停滞屏息，眼神微微失焦、目光虚落在斜前方空处，眉头内侧极轻微地向上挑起一毫米随即强行压平，随后喉部缓慢滚动、克制地吞咽一次。紧接着（3–6.5秒），她沉重而略显迟滞地轻眨一下眼睛，视线先重新聚焦直视镜头前方，下眼睑边缘蓄着一层极薄的水光；随后下巴微收、轻轻点头，仅嘴角向后上方牵起一道礼貌的浅笑，眼尾与眼周肌肉完全静止无笑纹。短暂停顿半拍后，她轻声开口说出“挺好的……祝你们幸福。”，语速比平时放慢，音调偏低平直、不带明快起伏，起音轻软，“挺好的”之后略微一顿，尾音“幸福”二字气声变重并微微下坠。最后（6.5–10秒），台词落定，嘴角的笑意仍僵硬维持了一秒多，随后一点点松懈落回平直；下巴颏肌肉极轻地收紧微颤，目光微微垂落半寸避开直视，她发出一声极缓慢、无声的深长吐气，双肩随吐气微不可察地下沉半寸，定格在安静克制的坐姿中。
 
 #### 三、英文提示词
-> Cinematic 1920s Republican-era China medium close-up, 10-second continuous dramatic shot. At 0–3s, a refined young Chinese woman in a dark, understated 1920s qipao with a neat period updo stands with her back turned to a 40-year-old Kuomintang military officer in a tailored 1920s uniform and Sam Browne belt watching her calmly from behind. From behind, her shoulders tremble almost imperceptibly for a fraction of a second while her hands at her sides clench the fabric of her qipao until her knuckles turn white; then she draws one deep, silent breath, steadying her back as her fingers deliberately unclench and smoothly brush away the creases on her dress. At 3–5.5s, she turns around gracefully and unhurriedly to face the officer; the instant she completes the turn, her brow is completely smooth, her hands fold neatly in front of her, and a warm, effortless, polite smile settles across her lips—her eyes calm, soft, and blinking naturally, as if nothing had ever happened. At 5.5–8.5s, giving a subtle, gracious nod, she speaks in Mandarin with a gentle, unhurried, completely steady voice: "长官久等了，刚沏好的茶，还热着呢。" ("Apologies for the wait, Officer—the tea was just brewed, it's still warm.") At 8.5–10s, the exact moment the officer glances away and steps slightly toward the tea table, the camera lingers on her face: the polite curve of her lips remains completely unchanged, yet all warmth drains instantly from her eyes, leaving her gaze flat, unblinking, and ice-cold as her fingers at her side quietly curl back into a tight fist.
+> Medium close-up cinematic shot in warm cafe side-backlighting, 10-second continuous take. A young Chinese woman in her mid-twenties with delicate features, dark hair loosely framing her face, and a soft beige knit sweater sits upright at a wooden cafe table. Initially (0–3s), her chest freezes mid-breath, her gaze drifts slightly unfocused past the foreground, the inner corners of her eyebrows lift by a millimeter before being firmly pressed back down, and her throat gives a slow, controlled swallow. Next (3–6.5s), after a slow, heavy blink, her eyes refocus steadily straight ahead with a thin sheen of unshed moisture pooling along the lower lash line. She gives a slight nod as only the corners of her mouth pull upward into a polite smile while her outer eye corners remain completely still with no crinkling. After a brief half-beat pause, she speaks softly in Mandarin at a slower pace, low and flat in pitch with minimal inflection and a gentle attack, pausing slightly mid-sentence before the final words trail off with a faint, breathy drop: "挺好的……祝你们幸福。" Finally (6.5–10s), once the line ends, the polite smile holds stiffly for over a second before gradually fading back to a flat line; her chin tightens with a barely perceptible quiver, her gaze drops slightly downward to avoid direct eye contact, and she releases a slow, silent, drawn-out exhale as her shoulders sink by a fraction of an inch into quiet stillness.
+
+#### 四、MiniMax H3（T2VA）直出格式（可选参考）
+```text
+integrated_multimodal_description: [Shot 1] Live-action, warm cafe side-backlighting, a medium close-up frames a young Chinese woman in her mid-twenties with delicate facial features, dark hair loosely framing her face, and a soft beige knit sweater, sitting upright at a wooden cafe table. The camera pushes in with small amplitude at slow speed toward her face. Initially, her spine stays straight while her chest freezes mid-breath; her gaze drifts slightly unfocused past the foreground, the inner corners of her eyebrows lift by a millimeter before being firmly pressed back down, and her throat gives a slow, controlled swallow. Next, after a slow, heavy blink, her eyes refocus steadily straight ahead with a thin sheen of unshed moisture pooling along the lower lash line. She gives a slight nod as only the corners of her mouth pull upward into a polite smile while her outer eye corners remain completely still with no crinkling. After a brief half-beat pause, the young Chinese woman with a soft, low, slightly breathy voice (S1) speaks at a slower pace with minimal pitch variation and a gentle attack, pausing slightly mid-sentence before her final words drop faintly: <d>[Chinese] 挺好的……祝你们幸福。</d> Once the line ends, the polite smile holds stiffly for over a second before gradually fading back to a flat line; her chin tightens with a barely perceptible quiver, her gaze drops slightly downward to avoid direct eye contact, and she releases a slow, silent exhale as her shoulders sink by a fraction of an inch into quiet stillness.
+
+overall_soundscape: Low, muffled cafe room ambience continues underneath with the occasional soft clink of porcelain cups in the distance. A faint rustle of knit fabric accompanies her slight nod, followed by a barely audible swallow and a slow, soft exhale near the end.
+
+non_diegetic_music: Sparse solo piano notes at a slow tempo, joined by sustained low cello tones that gradually decrease in volume and fade out.
+```
 
 ---
 
