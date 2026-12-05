@@ -21,9 +21,10 @@
 
 直接向 AI 图像/视频模型（Midjourney、Flux、Kling、Veo、Seedance、Sora）或真人演员输入抽象情绪词（如 `"sad face"`、`"angry expression"`、“冷酷的样子”），几乎必然得到**刻板、浮夸、充满“表演痕迹/AI 味”**的结果。
 
-在真实的心理学与电影表演学中，情绪并不是一个静态形容词，而是由**面部微肌群、眼神焦点、呼吸节奏、脊柱重心、手部无意识动作与时间微转折**共同构成的生理事件。**Acting-And-Art-Skill** 将这套跨学科理论工程化为一套轻量、按需加载的 Agent Skill：
+在真实的心理学与电影表演学中，情绪并不是一个静态形容词，而是由**面部微肌群、眼神焦点、呼吸节奏、脊柱重心、手部无意识动作、声音语调与时间微转折**共同构成的生理事件。**Acting-And-Art-Skill** 将这套跨学科理论工程化为一套轻量、按需加载的 Agent Skill：
 
-- **去抽象化（Anti-Cliché）**：严禁在提示词中使用空洞情绪形容词，全部替换为镜头可见的客观物理描述。
+- **去抽象化（Anti-Cliché）**：严禁在提示词中使用空洞情绪形容词，全部替换为镜头可见的客观物理描述，并内置防恐怖谷（上脸静止）、防定格摆拍、防声音混淆与防双人抢跑等硬线规则。
+- **2 核心 + 6 按需模块**：默认常驻「眼神 + 面部」，按景别与场景自动路由「呼吸躯干 / 手部动作 / 微时序 / 声音语调 / 双人倾听 / 角色基线」，头像特写不硬塞手部，同时支持用户自然语言随口点菜增删。
 - **全谱系覆盖**：内置 12 大情绪家族（八大基础情绪 1–5 级强度阶梯 + 自我意识情绪 + 高冷抽离态 + 复合/压抑泄密态 + 生理叠加态）。
 - **多场景分支路由**：自动区分 **AI 静态文生图 / AI 动态文生视频 / 真人导演讲戏 / 小说剧本描写** 四种输出语法。
 - **固定三段式交付**：每次稳定输出 **「一、中文表演拆解」+「二、中文提示词」+「三、英文提示词」**，开箱即用。
@@ -32,14 +33,14 @@
 
 ## 系统架构与工作流
 
-采用 **Progressive Disclosure（渐进式披露）** 架构：主文件 `SKILL.md` 保持精简（<100 行），只在需要时按需加载 `references/` 下的专业词库，兼顾表达深度与低 Token 消耗。
+采用 **Progressive Disclosure（渐进式披露）** 架构：主文件 `SKILL.md` 保持精简（~100 行），只在需要时按需加载 `references/` 下的专业词库，兼顾表达深度与低 Token 消耗。
 
 ```mermaid
 flowchart LR
-    A["用户输入<br/>情绪 / 剧情 / 角色状态"] --> B["Step 1: 状态定标与路由<br/>强度 1-5 · 外放/压抑 · 场景分支"]
-    B --> C["Step 2: 按需检索词库<br/>FACS · Oculesics · Laban · Spectrum"]
-    C --> D["Step 3: 五维物理转译<br/>眼神 / 微肌群 / 呼吸躯干 / 肢体 / 微时序"]
-    D --> E["Step 4: 反套路过滤 & 三段式输出<br/>中文拆解 + 中文提示词 + 英文提示词"]
+    A["用户输入<br/>情绪 / 剧情 / 景别 / 对戏"] --> B["Step 1: 定标与按需路由<br/>强度 1-5 · 分支 · 2核心+6按需模块"]
+    B --> C["Step 2: 按需检索词库<br/>FACS · Laban · Voice · Listening"]
+    C --> D["Step 3: 物理转译 & 反套路自检<br/>仅输出激活模块 · 动作链 · 防恐怖谷"]
+    D --> E["Step 4: 三段式交付<br/>中文拆解 + 中文提示词 + 英文提示词"]
 ```
 
 ### 四大场景分支（Scenario Branches）
@@ -55,15 +56,61 @@ flowchart LR
 
 ## 理论与文献支撑（Theoretical Foundations）
 
-本 Skill 的五维转译规则与词库均锚定在心理学、运动学与表演学领域的经典著作与同行评审论文之上：
+本 Skill 的物理转译规则与词库均锚定在心理学、运动学与表演学领域的经典著作与同行评审论文之上：
 
 | 表演维度 | 核心理论模型 | 支撑文献与经典著作 |
 | :--- | :--- | :--- |
-| **情绪颗粒度与强度** | 效价-唤醒度环形模型、情绪轮、情绪建构论 | Russell (1980) *A circumplex model of affect* (*JPSP*); Plutchik (1980) *Emotion: A Psychoevolutionary Synthesis*; Barrett (2017) *How Emotions Are Made* |
-| **面部微肌群** | FACS 面部动作编码系统、非言语微泄密 | Ekman & Friesen (1978/2002) *Facial Action Coding System (FACS)*; Ekman & Friesen (1969) *Nonverbal Leakage and Clues to Deception* (*Psychiatry*); Ekman (2003) *Emotions Revealed* |
-| **眼神与视觉行为** | 视线落点、凝视时长与眨眼频率研究 | Argyle & Cook (1976) *Gaze and Mutual Gaze* (Cambridge Univ. Press); Kendon (1967) *Some functions of gaze-direction in social interaction* (*Acta Psychologica*) |
-| **躯干、呼吸与动作质感** | 拉班动作分析（LMA 四因子）、情绪肢体神经科学 | Laban & Lawrence (1947) *Effort*; Laban (1950) *The Mastery of Movement*; de Gelder (2006) *Towards the neurobiology of emotional body language* (*Nature Reviews Neuroscience*) |
-| **手部行为与表演实操** | 自我安抚/阻隔动作、形体动作法、可执行导演指令 | Navarro (2008) *What Every BODY is Saying*; Stanislavski *An Actor Prepares*; Weston (1996) *Directing Actors*; Ackerman & Puglisi (2019) *The Emotion Thesaurus* |
+| **情绪颗粒度与强度** | 效价-唤醒度模型、情绪轮、峰值肢体定调 | Russell (1980) *JPSP*; Plutchik (1980); Barrett (2017/2019); Aviezer, Trope & Todorov (2012, *Science*) |
+| **面部微肌群与防恐怖谷** | FACS 动作编码、Duchenne 动态校验、上脸静止效应 | Ekman & Friesen (1978/2002); Frank et al. (1993, *JPSP*); Krumhuber & Manstead (2009, *Emotion*); Tinwell et al. (2011) |
+| **眼神、特写与动作传导链** | 视线行为、特写定眼法则、眼先动于头、证伪方向测谎 | Argyle & Cook (1976); Kendon (1967); Michael Caine (1990) *Acting in Film*; Ed Hooks *Acting for Animators*; Wiseman et al. (2012, *PLoS ONE*) |
+| **躯干、呼吸与动作质感** | 拉班动作分析（LMA 四因子）、情绪肢体神经科学 | Laban & Lawrence (1947); Laban (1950); de Gelder (2006, *Nature Rev. Neurosci.*); Navarro (2008) |
+| **声音、双人倾听与导演实操** | 相对基线声学线索、注视窗口与倾听回路、可执行动词 | Juslin & Laukka (2001/2003); Banse & Scherer (1996); Bavelas et al. (2002/2011); Clark & Krych (2004); Stanislavski; Weston (1996) |
+
+<details>
+<summary>展开查看完整参考文献（同行评审论文 DOI 与经典表演学书目）</summary>
+
+#### 1. 情绪理论与身体定调
+- Russell, J. A. (1980). A circumplex model of affect. *Journal of Personality and Social Psychology, 39*(6), 1161–1178. https://doi.org/10.1037/h0077714
+- Plutchik, R. (1980). *Emotion: A Psychoevolutionary Synthesis*. Harper & Row.
+- Barrett, L. F. (2017). *How Emotions Are Made: The Secret Life of the Brain*（中译：《情绪》）. Houghton Mifflin Harcourt.
+- Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., & Pollak, S. D. (2019). Emotional expressions reconsidered: Challenges to inferring emotion from human facial movements. *Psychological Science in the Public Interest, 20*(1), 1–68. https://doi.org/10.1177/1529100619832930
+- Aviezer, H., Trope, Y., & Todorov, A. (2012). Body cues, not facial expressions, discriminate between intense positive and negative emotions. *Science, 338*(6111), 1225–1229. https://doi.org/10.1126/science.1224313
+- de Gelder, B. (2006). Towards the neurobiology of emotional body language. *Nature Reviews Neuroscience, 7*(3), 242–249. https://doi.org/10.1038/nrn1872
+
+#### 2. 面部微肌群、微泄密、微笑动态与恐怖谷
+- Ekman, P., & Friesen, W. V. (1969). Nonverbal leakage and clues to deception. *Psychiatry, 32*(1), 88–106. https://doi.org/10.1080/00332747.1969.11023575 *(本 Skill 仅作微泄密表演设计参考，不作测谎诊断依据)*
+- Ekman, P., & Friesen, W. V. (1978); Ekman, P., Friesen, W. V., & Hager, J. C. (2002). *Facial Action Coding System (FACS) Manual*. Research Nexus.
+- Ekman, P. (2003). *Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life*（中译：《情绪的解析》）. Times Books / Henry Holt.
+- Frank, M. G., Ekman, P., & Friesen, W. V. (1993). Behavioral markers and recognizability of the smile of enjoyment. *Journal of Personality and Social Psychology, 64*(1), 83–93. https://doi.org/10.1037/0022-3514.64.1.83
+- Krumhuber, E. G., & Manstead, A. S. R. (2009). Can Duchenne smiles be feigned? New evidence on felt and false smiles. *Emotion, 9*(6), 807–820. https://doi.org/10.1037/a0017844
+- Tinwell, A., Grimshaw, M., Abdel Nabi, D., & Williams, A. (2011). Facial expression of emotion and perception of the Uncanny Valley in virtual characters. *Computers in Human Behavior, 27*(2), 741–749. https://doi.org/10.1016/j.chb.2010.10.018
+
+#### 3. 眼神、双人倾听与互动回路
+- Argyle, M., & Cook, M. (1976). *Gaze and Mutual Gaze*. Cambridge University Press.
+- Kendon, A. (1967). Some functions of gaze-direction in social interaction. *Acta Psychologica, 26*, 22–63.
+- Wiseman, R., Watt, C., ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The eyes don't have it: Lie detection and Neuro-Linguistic Programming. *PLoS ONE, 7*(7), e40259. https://doi.org/10.1371/journal.pone.0040259
+- Bavelas, J. B., Coates, L., & Johnson, T. (2002). Listener responses as a collaborative process: The role of gaze. *Journal of Communication, 52*(3), 566–580. https://doi.org/10.1111/j.1460-2466.2002.tb02562.x
+- Bavelas, J. B., & Gerwing, J. (2011). The listener as addressee in face-to-face dialogue. *International Journal of Listening, 25*(3), 178–198.
+- Clark, H. H., & Krych, M. A. (2004). Speaking while monitoring addressees for understanding. *Journal of Memory and Language, 50*(1), 62–81. https://doi.org/10.1016/j.jml.2003.08.004
+
+#### 4. 声音与情绪语调
+- Juslin, P. N., & Laukka, P. (2001). Impact of intended emotion intensity on cue utilization and decoding accuracy in vocal expression of emotion. *Emotion, 1*(4), 381–412. https://doi.org/10.1037/1528-3542.1.4.381
+- Juslin, P. N., & Laukka, P. (2003). Communication of emotions in vocal expression and music performance: Different channels, same code? *Psychological Bulletin, 129*(5), 770–814. https://doi.org/10.1037/0033-2909.129.5.770
+- Banse, R., & Scherer, K. R. (1996). Acoustic profiles in vocal emotion expression. *Journal of Personality and Social Psychology, 70*(3), 614–636. https://doi.org/10.1037/0022-3514.70.3.614
+- Scherer, K. R. (1986). Vocal affect expression: A review and a model for future research. *Psychological Bulletin, 99*(2), 143–165. https://doi.org/10.1037/0033-2909.99.2.143
+- Laukka, P., Juslin, P. N., & Bresin, R. (2005). A dimensional approach to vocal expression of emotion. *Cognition & Emotion, 19*(5), 633–653. https://doi.org/10.1080/02699930441000445
+- Pell, M. D., & Kotz, S. A. (2011). On the time course of vocal emotion recognition. *PLoS ONE, 6*(11), e27256. https://doi.org/10.1371/journal.pone.0027256
+
+#### 5. 电影表演、动作分析、动画与写作工具书
+- Stanislavski, K. (1936 / 2008). *An Actor Prepares*（中译：《演员的自我修养》） / *An Actor's Work*. Routledge.
+- Laban, R., & Lawrence, F. C. (1947). *Effort*; Laban, R. (1950). *The Mastery of Movement*（中译：《动作的掌握》）. Macdonald & Evans.
+- Caine, M. (1990). *Acting in Film: An Actor's Take on Movie Making*. Applause Theatre Books.
+- Weston, J. (1996 / 2021). *Directing Actors: Creating Memorable Performances for Film and Television*（中译：《导演演员》）. Michael Wiese Productions.
+- Hooks, E. (2000 / 2017). *Acting for Animators* (4th ed.). Routledge.
+- Navarro, J., & Karlins, M. (2008). *What Every BODY is Saying*（中译：《FBI教你读心术》）. William Morrow / HarperCollins.
+- Ackerman, A., & Puglisi, B. (2012; 2nd ed. 2019). *The Emotion Thesaurus: A Writer's Guide to Character Expression*（中译：《情绪词典》）. JADD Publishing.
+
+</details>
 
 ---
 
@@ -71,15 +118,17 @@ flowchart LR
 
 ```text
 Acting-And-Art-Skill/
-├── SKILL.md                           # 核心 4 步转译引擎、反套路规则与三段式输出模板
+├── SKILL.md                           # 核心 4 步引擎、2核心+6按需模块路由、反套路禁令与三段式模板
 ├── README.md                          # 工程化说明文档与实战案例
 ├── assets/
 │   └── cover.jpg                      # 仓库视觉封面图
 └── references/                        # 按需加载的专业知识库
     ├── emotion-spectrum.md            # 12 大情绪家族全谱系（1-5级强度 + 复合/冷酷/黑化/生理态）
-    ├── facs-and-gaze.md               # FACS 面部动作单元视觉映射表 + 5 维眼神物理矩阵
+    ├── facs-and-gaze.md               # FACS 面部动作单元视觉映射表 + 眼神与特写定眼矩阵
     ├── body-and-laban.md              # Laban 动作四因子 + 呼吸/脊柱重力 + 手部安抚与泄密词库
-    └── scenario-branches.md           # 4 大场景分支的专属语法与输出规范
+    ├── voice-and-prosody.md           # 声音与语调速查表（相对基线 5 槽位 + 怒/惧/喜与冷怒判别）
+    ├── listening-and-reaction.md      # 双人倾听与反应 4 条硬规则（禁抢跑 / 注视窗口 / 闭合回路）
+    └── scenario-branches.md           # 4 大场景分支语法、动作传导链与极简角色基线卡
 ```
 
 ---

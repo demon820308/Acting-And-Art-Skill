@@ -1,7 +1,7 @@
 # FACS 面部微肌群与眼神物理速查表
 
-> 理论支撑：Paul Ekman & Wallace V. Friesen (1978/2002) *Facial Action Coding System (FACS)*；Michael Argyle & Mark Cook (1976) *Gaze and Mutual Gaze*；Adam Kendon (1967) *Acta Psychologica*。
-> 使用原则：**不要把 AU 编号直接写进最终提示词**，而是使用右侧对应的“镜头可见描述（中/英）”。
+> 理论支撑：Paul Ekman & Wallace V. Friesen (1978/2002) *Facial Action Coding System (FACS)*；Frank, Ekman & Friesen (1993, *JPSP*)；Krumhuber & Manstead (2009, *Emotion*)；Michael Argyle & Mark Cook (1976)；Adam Kendon (1967)；Michael Caine (1990) *Acting in Film*。
+> 使用原则：**不要把 AU 编号直接写进最终提示词**，而是使用右侧对应的“镜头可见描述（中/英）”。FACS 描述的是**肌肉动作而非情绪铁证**——同一肌肉形态在不同情境下可对应不同含义。
 
 ---
 
@@ -15,7 +15,7 @@
 | **AU4** | 眉头下压聚拢 | 愤怒、专注、痛苦、悲伤 | 眉头紧锁向中间聚拢，眉心挤出竖纹 | eyebrows knitted together and pulled down, vertical furrow between brows |
 | **AU1+4** | 内眉上扬+聚拢 | **真实悲痛/哀伤核心特征** | 眉头内侧高挑且向中聚拢，额头中央浮现浅淡“八字”悲纹 | inner corners of eyebrows raised and drawn together in a grief-stricken furrow |
 | **AU5** | 上眼睑抬高 | 惊恐、震惊、狂热、警觉 | 上眼睑骤然睁大，露出上方一圈眼白 | upper eyelids pulled wide open, exposing a sliver of sclera above the iris |
-| **AU6** | 眼轮匝肌收缩（提颊） | **真诚微笑（Duchenne）**、痛哭 | 眼尾挤出自然细纹，下眼睑微微托起、苹果肌上提 | crow's feet crinkling naturally at the outer corners, lower eyelids gently lifted |
+| **AU6** | 眼轮匝肌收缩（提颊） | **享受型微笑的一致性线索（Duchenne，可被主动伪装，需结合平滑起落与时长）**、痛哭 | 眼尾挤出自然细纹，下眼睑微微托起、苹果肌上提 | crow's feet crinkling naturally at the outer corners, lower eyelids gently lifted |
 | **AU7** | 眼睑收紧眯眼 | 审视、愤怒、冷酷、怀疑、强忍泪水 | 下眼睑收紧微抬，双目微眯呈锐利审视线 | lower eyelids tensed and narrowed into a sharp, guarded squint |
 | **AU43/45** | 眼睑低垂/闭合 | 疲惫、麻木、轻蔑、沉醉、悲痛逃避 | 上眼睑沉重低垂半掩瞳孔，仿佛无力抬眼 | heavy upper eyelids drooping halfway over the irises |
 
@@ -24,7 +24,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **AU9** | 皱鼻 | 强烈厌恶、反胃、嫌弃 | 鼻梁两侧皮肤向上皱起，鼻翼微抬 | bridge of the nose wrinkled tightly, nostrils flared slightly upward |
 | **AU10** | 上唇上提 | 厌恶、轻蔑、忍痛、抽泣 | 上唇微掀，隐约露出上排齿缘 | upper lip raised slightly, barely baring the upper teeth |
-| **AU12** | 嘴角向后上方拉伸 | 微笑（**单用=假笑/礼貌笑；配AU6=真笑**） | 嘴角温和上扬 / 仅嘴角机械牵起而眼周全无笑意 | corners of the mouth gently curving upward / lips pulled into a polite smile that doesn't reach the eyes |
+| **AU12** | 嘴角向后上方拉伸 | 微笑（单用常显礼貌/疏离；配 AU6 + 平滑起落与 0.5–4s 时长构成享受笑一致性线索；**摆拍僵硬靠定格与起落生硬体现，不把“对称”本身判假**） | 嘴角温和上扬 / 仅嘴角牵起而眼周静止 | corners of the mouth gently curving upward / lips pulled into a polite smile that doesn't reach the eyes |
 | **AU14** | 嘴角收紧（单侧/双侧） | **轻蔑、冷笑、嘲弄、得意** | 单侧嘴角极轻微地向后收紧上勾，带着克制的嘲意 | one corner of the mouth tightened and subtly curled into a faint smirk |
 | **AU15** | 嘴角下拉 | 悲伤、失望、委屈、厌世 | 嘴角无力向下耷拉，呈现下弯弧度 | corners of the mouth pulled downward |
 | **AU17** | 下巴肌肉上推 | **强忍哭泣/委屈/倔强** | 下巴颏紧绷微微上顶，皮肤起细密凹凸纹并轻颤 | chin boss pushed upward and dimpled, quivering slightly under tension |
@@ -46,3 +46,5 @@
 | **3. 眨眼频率（Blink Rate）** | • 几乎不眨眼（凝固感）/ unblinking stillness<br>• 缓慢沉重的眨眼 / slow, heavy blinks<br>• 快速急促的眨眼 / rapid, fluttering blinks | 冷酷、杀意、震惊、深情凝视<br>疲惫、忧伤、悲痛、释怀<br>紧张、说谎、强忍眼泪、慌乱 |
 | **4. 湿润度与充血（Moisture）** | • 干涩冰冷、缺乏反光 / dry, cool, flat gaze<br>• 下眼睑蓄着一层薄薄水光但未坠落 / a thin sheen of unshed tears pooling along the lower lash line<br>• 眼眶泛红、眼尾充血、泪水失控滑落 / reddened rims, tears spilling silently down the cheeks | 冷酷、麻木、疏离<br>忧伤、隐忍悲伤、委屈、感动<br>悲痛欲绝、喜极而泣、崩溃 |
 | **5. 眼睑与微动（Eyelid Tension）** | • 上眼睑微压（捕食者/审视感）/ slightly hooded upper lids<br>• 下眼睑轻微抽动 / subtle twitch in the lower eyelid<br>• 眼角柔软松弛 / softened outer eye corners | 冷酷、掌控、傲慢、魅惑<br>极度克制怒火、濒临崩溃<br>温柔、真笑、安心、深情 |
+
+> **特写镜头补充（Michael Caine *Acting in Film*）**：景别越近，眼部与面部动作幅度越要收小。大特写中目光在对方双眼间来回扫视会被镜头放大成心虚游移；表现掌控感、压迫感或深情时，应**锁定单一落点（对方单眼）并尽量少眨眼**。
