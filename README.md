@@ -153,26 +153,7 @@ git clone https://github.com/demon820308/Acting-And-Art-Skill.git ~/.agents/skil
 
 ## 精选实战示例（Showcase）
 
-### 示例一：复合社交伪装 ——「面对讨厌的人，还要面带一丝微笑和对方聊天」
-
-> **场景定位**：面对厌恶对象的社交敷衍微笑（强度 2/5 · 复合/克制泄密）｜**分支 B · AI 动态文生视频**
-
-#### 一、中文表演拆解
-- **眼神与视线**：目光礼貌地停在对方眉心或鼻梁一带而非直入眼底；眼周肌肉完全静止、毫无笑纹，眼底干涩清冷，眨眼克制而略显迟缓，偶有半秒极轻的视线偏离。
-- **脸部微肌群**：嘴角对称地牵起一丝克制的浅弧度，笑意完全止步于下半张脸，苹果肌与眼尾纹丝不动；鼻翼与咬肌维持着极轻微的紧绷感。
-- **呼吸与躯干**：脊柱坐得笔直却透着生硬，双肩微绷；上半身不着痕迹地向后微撤半寸并略微侧肩，拉开微妙的物理边界，呼吸浅而平稳。
-- **肢体与手部**：倾听时礼貌而机械地轻点一下头，动作精准受控；交叠在桌下或身前的手指悄然扣紧，拇指无意识地轻抵另一侧指节。
-- **微时序 / 克制泄密**：均匀浅笑点头倾听 → 在对方话音间歇的半秒里，嘴角弧度微不可察地僵硬一瞬、上眼睑极轻地沉了半分 → 一次极浅的吸气后，重新端起恰到好处的礼貌嘴角开口回应。
-
-#### 二、中文提示词
-> 人物脊柱端正微绷，上半身不着痕迹地略微后撤并轻侧双肩，与对话者保持着微妙的物理边界。嘴角对称地牵起一丝极浅的礼貌弧度，笑意却完全止步于下半张脸，眼尾与眼周肌肉纹丝不动，目光清冷克制地停留在视线前方。倾听时有节奏地轻点一下头，动作精准而略显僵硬；交叠在身前的手指悄然扣紧，拇指轻抵指节。在停顿的半秒里，上眼睑微不可察地轻沉一瞬，随即以平稳的浅呼吸重新稳住嘴角弧度，从容开口回应。
-
-#### 三、英文提示词
-> The subject sits upright with subtle tension across the shoulders, torso imperceptibly angled slightly back to maintain a quiet physical boundary. The corners of the mouth curve upward into a thin, symmetrical polite smile that never reaches the eyes—the skin around the outer eye corners remains completely still and smooth, while the gaze stays cool, dry, and measured, resting near the listener's brow rather than making warm eye contact. Listening calmly, the subject gives a single measured, controlled nod while their clasped fingers beneath the frame quietly tighten, thumb pressing against a knuckle. For a split second during a pause, the upper eyelids dip barely a millimeter before a shallow, steady breath resets the composed curve of the lips as they begin to speak.
-
----
-
-### 示例二：三段式电影级强反差 ——「1920年代中国美女面对杀父仇人（10 秒连贯长镜头）」
+### 示例一：三段式电影级强反差 ——「1920年代中国美女面对杀父仇人（10 秒连贯长镜头）」
 
 > **场景定位**：背对悲怒隐忍 → 转身“无事发生”温婉伪装 → 收尾 1.5 秒眼底温度骤降的极隐蔽泄密（强度 4/5 · 三段式强反差微表演）｜**分支 B · AI 动态文生视频（含台词）**
 
@@ -192,6 +173,34 @@ git clone https://github.com/demon820308/Acting-And-Art-Skill.git ~/.agents/skil
 
 #### 三、英文提示词
 > Cinematic 1920s Republican-era China medium close-up, 10-second continuous dramatic shot. At 0–3s, a refined young Chinese woman in a dark, understated 1920s qipao with a neat period updo stands with her back turned to a 40-year-old Kuomintang military officer in a tailored 1920s uniform and Sam Browne belt watching her calmly from behind. From behind, her shoulders tremble almost imperceptibly for a fraction of a second while her hands at her sides clench the fabric of her qipao until her knuckles turn white; then she draws one deep, silent breath, steadying her back as her fingers deliberately unclench and smoothly brush away the creases on her dress. At 3–5.5s, she turns around gracefully and unhurriedly to face the officer; the instant she completes the turn, her brow is completely smooth, her hands fold neatly in front of her, and a warm, effortless, polite smile settles across her lips—her eyes calm, soft, and blinking naturally, as if nothing had ever happened. At 5.5–8.5s, giving a subtle, gracious nod, she speaks in Mandarin with a gentle, unhurried, completely steady voice: "长官久等了，刚沏好的茶，还热着呢。" ("Apologies for the wait, Officer—the tea was just brewed, it's still warm.") At 8.5–10s, the exact moment the officer glances away and steps slightly toward the tea table, the camera lingers on her face: the polite curve of her lips remains completely unchanged, yet all warmth drains instantly from her eyes, leaving her gaze flat, unblinking, and ice-cold as her fingers at her side quietly curl back into a tight fist.
+
+---
+
+### 示例二：强颜欢笑的十秒余韵 ——「咖啡馆听到前任婚讯（10 秒单镜头 + H3 兼容）」
+
+> **场景定位**：掩饰性刺痛 / 礼貌面具下的克制悲伤（强度 3/5 · 压抑 / 微泄密）｜**分支 B · AI 动态文生视频（10 秒，含中文台词，手部不入画）**
+
+#### 一、中文表演拆解
+- **眼神与视线**：前段焦点先游离失焦、虚落在对方肩侧空气里；中段经由一次沉重缓慢的眨眼重新聚焦、锁住对方单眼，下眼睑边缘蓄起一层极薄的水光但强忍未落，眼周与眼尾肌肉全程静止不参与笑意；尾段台词落定后，视线微微垂落半寸避开直视。
+- **脸部微肌群**：听到消息时眉头内侧极轻地向上挑起一毫米随即压平；戴上面具时仅嘴角向后上方牵起一道克制的礼貌弧度（上半脸不动、下半脸微笑的反差）；台词结束后嘴角弧度多撑住一拍才缓缓松落回平直，下巴颏肌肉轻微上顶收紧并出现一瞬极细微的发颤。
+- **呼吸与躯干**：全程维持脊柱笔直的抗重力体面坐姿。受刺激瞬间胸廓骤停屏息，随后喉部缓慢滚动吞咽一次；说完台词后，一次极缓慢、几乎无声的长吐气，双肩随着吐气微不可察地下沉半寸。
+- **声音与语调**：语速相对本人常态明显偏慢，开句前留出一拍压抑后的极轻吸气；音高整体偏低、起伏极窄而平直，毫无明快上扬感；音量轻柔收住，起音慢而偏软，“挺好的”之后有半秒微卡顿，“祝你们幸福”尾字气声变重、气息微虚下坠。
+- **微时序与泄密**：10 秒完整走完 `听见刺激与屏息消化（0–3秒）→ 眨眼切入、眼先回焦、带笑说出台词（3–6.5秒）→ 笑意强撑后缓落、垂眼长吐气（6.5–10秒）`；核心泄密在吞咽、眼周静止的水光、句中微顿以及笑意缓慢撤退后的下巴微紧。
+
+#### 二、中文提示词
+> 中近景电影感单人镜头，咖啡馆暖调侧逆光，10秒连续镜头。一位面容精致的年轻中国女性端坐于咖啡馆木桌前，乌黑长发微松垂落脸侧，身着浅米色软针织衫。起初（0–3秒），她脊柱笔直端坐，听到话语后胸廓瞬间停滞屏息，眼神微微失焦、目光虚落在斜前方空处，眉头内侧极轻微地向上挑起一毫米随即强行压平，随后喉部缓慢滚动、克制地吞咽一次。紧接着（3–6.5秒），她沉重而略显迟滞地轻眨一下眼睛，视线先重新聚焦直视镜头前方，下眼睑边缘蓄着一层极薄的水光；随后下巴微收、轻轻点头，仅嘴角向后上方牵起一道礼貌的浅笑，眼尾与眼周肌肉完全静止无笑纹。短暂停顿半拍后，她轻声开口说出“挺好的……祝你们幸福。”，语速比平时放慢，音调偏低平直、不带明快起伏，起音轻软，“挺好的”之后略微一顿，尾音“幸福”二字气声变重并微微下坠。最后（6.5–10秒），台词落定，嘴角的笑意仍僵硬维持了一秒多，随后一点点松懈落回平直；下巴颏肌肉极轻地收紧微颤，目光微微垂落半寸避开直视，她发出一声极缓慢、无声的深长吐气，双肩随吐气微不可察地下沉半寸，定格在安静克制的坐姿中。
+
+#### 三、英文提示词
+> Medium close-up cinematic shot in warm cafe side-backlighting, 10-second continuous take. A young Chinese woman in her mid-twenties with delicate features, dark hair loosely framing her face, and a soft beige knit sweater sits upright at a wooden cafe table. Initially (0–3s), her chest freezes mid-breath, her gaze drifts slightly unfocused past the foreground, the inner corners of her eyebrows lift by a millimeter before being firmly pressed back down, and her throat gives a slow, controlled swallow. Next (3–6.5s), after a slow, heavy blink, her eyes refocus steadily straight ahead with a thin sheen of unshed moisture pooling along the lower lash line. She gives a slight nod as only the corners of her mouth pull upward into a polite smile while her outer eye corners remain completely still with no crinkling. After a brief half-beat pause, she speaks softly in Mandarin at a slower pace, low and flat in pitch with minimal inflection and a gentle attack, pausing slightly mid-sentence before the final words trail off with a faint, breathy drop: "挺好的……祝你们幸福。" Finally (6.5–10s), once the line ends, the polite smile holds stiffly for over a second before gradually fading back to a flat line; her chin tightens with a barely perceptible quiver, her gaze drops slightly downward to avoid direct eye contact, and she releases a slow, silent, drawn-out exhale as her shoulders sink by a fraction of an inch into quiet stillness.
+
+#### 四、MiniMax H3（T2VA）直出格式（可选参考）
+```text
+integrated_multimodal_description: [Shot 1] Live-action, warm cafe side-backlighting, a medium close-up frames a young Chinese woman in her mid-twenties with delicate facial features, dark hair loosely framing her face, and a soft beige knit sweater, sitting upright at a wooden cafe table. The camera pushes in with small amplitude at slow speed toward her face. Initially, her spine stays straight while her chest freezes mid-breath; her gaze drifts slightly unfocused past the foreground, the inner corners of her eyebrows lift by a millimeter before being firmly pressed back down, and her throat gives a slow, controlled swallow. Next, after a slow, heavy blink, her eyes refocus steadily straight ahead with a thin sheen of unshed moisture pooling along the lower lash line. She gives a slight nod as only the corners of her mouth pull upward into a polite smile while her outer eye corners remain completely still with no crinkling. After a brief half-beat pause, the young Chinese woman with a soft, low, slightly breathy voice (S1) speaks at a slower pace with minimal pitch variation and a gentle attack, pausing slightly mid-sentence before her final words drop faintly: <d>[Chinese] 挺好的……祝你们幸福。</d> Once the line ends, the polite smile holds stiffly for over a second before gradually fading back to a flat line; her chin tightens with a barely perceptible quiver, her gaze drops slightly downward to avoid direct eye contact, and she releases a slow, silent exhale as her shoulders sink by a fraction of an inch into quiet stillness.
+
+overall_soundscape: Low, muffled cafe room ambience continues underneath with the occasional soft clink of porcelain cups in the distance. A faint rustle of knit fabric accompanies her slight nod, followed by a barely audible swallow and a slow, soft exhale near the end.
+
+non_diegetic_music: Sparse solo piano notes at a slow tempo, joined by sustained low cello tones that gradually decrease in volume and fade out.
+```
 
 ---
 
