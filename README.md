@@ -35,13 +35,9 @@
 
 采用 **Progressive Disclosure（渐进式披露）** 架构：主文件 `SKILL.md` 保持精简（~100 行），只在需要时按需加载 `references/` 下的专业词库，兼顾表达深度与低 Token 消耗。
 
-```mermaid
-flowchart LR
-    A["用户输入<br/>情绪 / 剧情 / 景别 / 对戏"] --> B["Step 1: 定标与按需路由<br/>强度 1-5 · 分支 · 2核心+6按需模块"]
-    B --> C["Step 2: 按需检索词库<br/>FACS · Laban · Voice · Listening"]
-    C --> D["Step 3: 物理转译 & 反套路自检<br/>仅输出激活模块 · 动作链 · 防恐怖谷"]
-    D --> E["Step 4: 三段式交付<br/>中文拆解 + 中文提示词 + 英文提示词"]
-```
+<p align="center">
+  <img src="./assets/workflow.svg" alt="Acting-And-Art-Skill 系统架构与工作流" width="100%" />
+</p>
 
 ### 四大场景分支（Scenario Branches）
 
@@ -66,8 +62,7 @@ flowchart LR
 | **躯干、呼吸与动作质感** | 拉班动作分析（LMA 四因子）、情绪肢体神经科学 | Laban & Lawrence (1947); Laban (1950); de Gelder (2006, *Nature Rev. Neurosci.*); Navarro (2008) |
 | **声音、双人倾听与导演实操** | 相对基线声学线索、注视窗口与倾听回路、可执行动词 | Juslin & Laukka (2001/2003); Banse & Scherer (1996); Bavelas et al. (2002/2011); Clark & Krych (2004); Stanislavski; Weston (1996) |
 
-<details>
-<summary>展开查看完整参考文献（同行评审论文 DOI 与经典表演学书目）</summary>
+### 完整参考文献（同行评审论文 DOI 与经典表演学书目）
 
 #### 1. 情绪理论与身体定调
 - Russell, J. A. (1980). A circumplex model of affect. *Journal of Personality and Social Psychology, 39*(6), 1161–1178. https://doi.org/10.1037/h0077714
@@ -110,8 +105,6 @@ flowchart LR
 - Navarro, J., & Karlins, M. (2008). *What Every BODY is Saying*（中译：《FBI教你读心术》）. William Morrow / HarperCollins.
 - Ackerman, A., & Puglisi, B. (2012; 2nd ed. 2019). *The Emotion Thesaurus: A Writer's Guide to Character Expression*（中译：《情绪词典》）. JADD Publishing.
 
-</details>
-
 ---
 
 ## 目录结构
@@ -121,7 +114,8 @@ Acting-And-Art-Skill/
 ├── SKILL.md                           # 核心 4 步引擎、2核心+6按需模块路由、反套路禁令与三段式模板
 ├── README.md                          # 工程化说明文档与实战案例
 ├── assets/
-│   └── cover.jpg                      # 仓库视觉封面图
+│   ├── cover.jpg                      # 仓库视觉封面图
+│   └── workflow.svg                   # 系统工作流矢量示意图
 └── references/                        # 按需加载的专业知识库
     ├── emotion-spectrum.md            # 12 大情绪家族全谱系（1-5级强度 + 复合/冷酷/黑化/生理态）
     ├── facs-and-gaze.md               # FACS 面部动作单元视觉映射表 + 眼神与特写定眼矩阵
