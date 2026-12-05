@@ -153,7 +153,7 @@ git clone https://github.com/demon820308/Acting-And-Art-Skill.git ~/.agents/skil
 
 ## 精选实战示例（Showcase）
 
-### 示例一：强颜欢笑的十秒余韵 ——「咖啡馆听到前任婚讯（10 秒单镜头 + H3 兼容）」
+### 示例一：强颜欢笑的十秒余韵 ——「咖啡馆听到前任婚讯（10 秒单镜头）」
 
 > **场景定位**：掩饰性刺痛 / 礼貌面具下的克制悲伤（强度 3/5 · 压抑 / 微泄密）｜**分支 B · AI 动态文生视频（10 秒，含中文台词，手部不入画）**
 
@@ -169,15 +169,6 @@ git clone https://github.com/demon820308/Acting-And-Art-Skill.git ~/.agents/skil
 
 #### 三、英文提示词
 > Medium close-up cinematic shot in warm cafe side-backlighting, 10-second continuous take. A young Chinese woman in her mid-twenties with delicate features, dark hair loosely framing her face, and a soft beige knit sweater sits upright at a wooden cafe table. Initially (0–3s), her chest freezes mid-breath, her gaze drifts slightly unfocused past the foreground, the inner corners of her eyebrows lift by a millimeter before being firmly pressed back down, and her throat gives a slow, controlled swallow. Next (3–6.5s), after a slow, heavy blink, her eyes refocus steadily straight ahead with a thin sheen of unshed moisture pooling along the lower lash line. She gives a slight nod as only the corners of her mouth pull upward into a polite smile while her outer eye corners remain completely still with no crinkling. After a brief half-beat pause, she speaks softly in Mandarin at a slower pace, low and flat in pitch with minimal inflection and a gentle attack, pausing slightly mid-sentence before the final words trail off with a faint, breathy drop: "挺好的……祝你们幸福。" Finally (6.5–10s), once the line ends, the polite smile holds stiffly for over a second before gradually fading back to a flat line; her chin tightens with a barely perceptible quiver, her gaze drops slightly downward to avoid direct eye contact, and she releases a slow, silent, drawn-out exhale as her shoulders sink by a fraction of an inch into quiet stillness.
-
-#### 四、MiniMax H3（T2VA）直出格式（可选参考）
-```text
-integrated_multimodal_description: [Shot 1] Live-action, warm cafe side-backlighting, a medium close-up frames a young Chinese woman in her mid-twenties with delicate facial features, dark hair loosely framing her face, and a soft beige knit sweater, sitting upright at a wooden cafe table. The camera pushes in with small amplitude at slow speed toward her face. Initially, her spine stays straight while her chest freezes mid-breath; her gaze drifts slightly unfocused past the foreground, the inner corners of her eyebrows lift by a millimeter before being firmly pressed back down, and her throat gives a slow, controlled swallow. Next, after a slow, heavy blink, her eyes refocus steadily straight ahead with a thin sheen of unshed moisture pooling along the lower lash line. She gives a slight nod as only the corners of her mouth pull upward into a polite smile while her outer eye corners remain completely still with no crinkling. After a brief half-beat pause, the young Chinese woman with a soft, low, slightly breathy voice (S1) speaks at a slower pace with minimal pitch variation and a gentle attack, pausing slightly mid-sentence before her final words drop faintly: <d>[Chinese] 挺好的……祝你们幸福。</d> Once the line ends, the polite smile holds stiffly for over a second before gradually fading back to a flat line; her chin tightens with a barely perceptible quiver, her gaze drops slightly downward to avoid direct eye contact, and she releases a slow, silent exhale as her shoulders sink by a fraction of an inch into quiet stillness.
-
-overall_soundscape: Low, muffled cafe room ambience continues underneath with the occasional soft clink of porcelain cups in the distance. A faint rustle of knit fabric accompanies her slight nod, followed by a barely audible swallow and a slow, soft exhale near the end.
-
-non_diegetic_music: Sparse solo piano notes at a slow tempo, joined by sustained low cello tones that gradually decrease in volume and fade out.
-```
 
 ---
 
